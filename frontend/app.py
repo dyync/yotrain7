@@ -2371,7 +2371,7 @@ def create_app():
                     video_image_output_path = gr.Textbox(visible=False)
                 
                 
-                ith gr.Row(visible=False) as row_video_input:
+                with gr.Row(visible=False) as row_video_input:
                     video_input_prompt = gr.Textbox(placeholder=f'Two dragons fighting in space', value=f'Two dragons fighting in space', label="Text prompt", show_label=True, visible=True, lines=2)
 
                     video_input_upload = gr.Image(label="Image prompt", type="filepath", visible=False)
